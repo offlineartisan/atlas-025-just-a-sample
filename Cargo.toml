@@ -1,6 +1,6 @@
 [package]
 name = "atlas-025-just-a-sample"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Modern open-source audio sampler plugin"
