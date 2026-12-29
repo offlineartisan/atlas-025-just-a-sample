@@ -1,10 +1,16 @@
 # atlas-025-just-a-sample
 
-Modern open-source audio sampler plugin
+**Turning point** · Play a pitched loop with crossfades and reverse.
+
+![Atlas 025 Turning point CLAP editor with Tune, Drift, Attack and Release controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [BOBONA/Just-a-Sample](https://github.com/BOBONA/Just-a-Sample) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Modern open-source audio sampler plugin
 
 ## Download (Linux & macOS CLAP)
 
